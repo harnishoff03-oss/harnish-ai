@@ -86,9 +86,11 @@ Git | GitHub | VS Code | Arduino IDE | Tkinter | Matplotlib
 
  Email: harnishoff03@gmail.com
 
- LinkedIn: Add your LinkedIn profile here.
+ LinkedIn: https://www.linkedin.com/in/harnish-bala-5266363aa?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 
- GitHub: https://github.com/YOUR_USERNAME
+ GitHub: https://github.com/harnish-ai
+
+ Contact Number: 6369899588 
 
 ---
 
