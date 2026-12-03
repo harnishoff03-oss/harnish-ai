@@ -1,1 +1,95 @@
-# harnish-ai
+# Hi, I'm Harnish! 
+
+### Artificial Intelligence & Data Engineering Student | Aspiring AI Engineer
+
+ Second-year student at Jain University, Karnataka.
+
+ Passionate about programming, Artificial Intelligence, Machine Learning, and Data Engineering.
+
+ Currently exploring new technologies and building practical projects to improve my technical skills.
+
+---
+
+##  About Me
+
+- Pursuing Bachelor's Degree in Artificial Intelligence and Data Engineering.
+- Interested in Python programming and software development.
+- Learning Artificial Intelligence and Machine Learning.
+- Exploring Data Analytics and Database Management.
+- Interested in developing real-world technology solutions.
+- Looking for internship opportunities in AI, ML, and Data Engineering.
+
+---
+
+## Technical Skills
+
+**Programming Languages**
+
+Python | Java | C
+
+**Database**
+
+SQL | SQLite
+
+**AI & Data Science**
+
+Machine Learning Fundamentals | Data Analysis
+
+**Tools & Technologies**
+
+Git | GitHub | VS Code | Arduino IDE | Tkinter | Matplotlib
+
+---
+
+## Featured Projects
+
+### 1. Expense Tracker Application
+- Developed a desktop-based expense management application using Python.
+- Designed the graphical interface using Tkinter.
+- Integrated SQLite for storing expense records.
+- Used Matplotlib for visualizing expenses.
+
+**Technologies:** Python, Tkinter, SQLite, Matplotlib
+
+### 2. Weather Monitoring System
+- Developed an IoT-based weather monitoring system.
+- Used NodeMCU ESP8266 for collecting environmental data.
+- Integrated sensors for weather monitoring.
+- Used Blynk for real-time monitoring.
+
+**Technologies:** NodeMCU ESP8266, Arduino IDE, Blynk, Sensors
+
+---
+
+## Currently Learning
+
+- Artificial Intelligence
+- Machine Learning
+- Data Structures and Algorithms
+- Data Engineering
+- Python Development
+- Database Management
+
+---
+
+## Career Interests
+
+- Artificial Intelligence Engineer
+- Machine Learning Engineer
+- Data Engineer
+- Data Analyst
+- Software Developer
+
+---
+
+## Connect With Me
+
+ Email: harnishoff03@gmail.com
+
+ LinkedIn: Add your LinkedIn profile here.
+
+ GitHub: https://github.com/YOUR_USERNAME
+
+---
+
+ *"Building skills today to create intelligent solutions tomorrow."*
