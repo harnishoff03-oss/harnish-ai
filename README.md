@@ -82,13 +82,62 @@ Git | GitHub | VS Code | Arduino IDE | Tkinter | Matplotlib
 
 ---
 
+Featured Projects
+
+1. Personal Expense Tracker
+
+A Python-based desktop application for managing personal finances.
+
+Features:
+
+Expense tracking and management
+
+Income management
+
+Monthly budget tracking
+
+Savings goals
+
+Financial analytics and visualizations
+
+PDF, Excel and CSV reports
+
+Technologies: Python, Tkinter, SQLite, Matplotlib
+
+🔗 https://github.com/harnishoff03-oss/Expense-Tracker?utm_source
+
+2. StockMate – Inventory Management System
+
+A full-stack web application designed to simplify inventory and product management.
+
+Features:
+
+Product management
+
+Inventory tracking
+
+Stock quantity monitoring
+
+Low-stock alerts
+
+User authentication
+
+Database integration
+
+Technologies: React, JavaScript, Node.js, Express.js, MongoDB
+
+🌐 https://stockmate-drab.vercel.app/?utm_source
+
+💻 https://github.com/harnishoff03-oss/Stockmate?utm_source
+
+
 ## Connect With Me
 
  Email: harnishoff03@gmail.com
 
  LinkedIn: https://www.linkedin.com/in/harnish-bala-5266363aa?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 
- GitHub: https://github.com/harnish-ai
+ GitHub: https://github.com/harnishoff03-oss
 
  Contact Number: 6369899588 
 
